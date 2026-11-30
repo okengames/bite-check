@@ -139,11 +139,11 @@ footer {
 .restaurants-page {
     max-width: 1200px;
     margin: auto;
-    padding: 70px 8%;
+    padding: 35px 8%;
 }
 
 .restaurants-heading {
-    margin-bottom: 45px;
+    margin-bottom: 25px;
 }
 
 .restaurants-heading h1 {
