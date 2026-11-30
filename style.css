@@ -134,3 +134,66 @@ footer {
         padding: 80px 7%;
     }
 }
+/* PÁGINA DE RESTAURANTES */
+
+.restaurants-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 8%;
+}
+
+.restaurants-heading {
+    margin-bottom: 45px;
+}
+
+.restaurants-heading h1 {
+    font-size: 65px;
+}
+
+.restaurants-heading h1 span {
+    color: #f63600;
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.restaurant-card {
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    overflow: hidden;
+    background: white;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.restaurant-info {
+    padding: 18px;
+}
+
+.restaurant-info h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.restaurant-info p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.restaurant-info span {
+    color: #f63600;
+    font-weight: bold;
+}
+
+@media (max-width: 750px) {
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+    }
+}
