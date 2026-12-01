@@ -38,52 +38,70 @@
 
 <section class="filters">
 
-    <h2>Filtrar pratos</h2>
+    <div class="filter-top">
+        <div>
+            <h2>Explorar pratos</h2>
+            <p>Encontra exatamente o que procuras.</p>
+        </div>
 
-    <div class="filter-options">
+        <details class="filter-menu">
+            <summary>☷ Filtros</summary>
 
-        <label>
-            <input type="checkbox" id="vegetariano">
-            🥗 Vegetariano
-        </label>
+            <div class="filter-panel">
 
-        <label>
-            <input type="checkbox" id="sem-gluten">
-            🌾 Sem glúten
-        </label>
+                <h3>Características</h3>
 
-        <label>
-            <input type="checkbox" id="picante">
-            🌶️ Picante
-        </label>
+                <label>
+                    <input type="checkbox" id="vegetariano">
+                    Vegetariano
+                </label>
 
-        <label>
-            <input type="checkbox" id="buffet">
-            🍽️ Buffet livre
-        </label>
+                <label>
+                    <input type="checkbox" id="sem-gluten">
+                    Sem glúten
+                </label>
 
+                <label>
+                    <input type="checkbox" id="picante">
+                    Picante
+                </label>
+
+                <label>
+                    <input type="checkbox" id="buffet">
+                    Buffet livre
+                </label>
+
+                <h3>Preço (€)</h3>
+
+                <div class="price-inputs">
+                    <input type="number" id="preco-min"
+                           min="0" placeholder="Mínimo">
+
+                    <input type="number" id="preco-max"
+                           min="0" placeholder="Máximo">
+                </div>
+
+                <button class="filter-button">
+                    Aplicar filtros
+                </button>
+
+            </div>
+        </details>
     </div>
 
-    <div class="price-filter">
+    <div class="quick-filters">
 
-        <h3>Intervalo de preço</h3>
+        <span>Explorar por:</span>
 
-        <label>
-            Mínimo (€)
-            <input type="number" id="preco-min" min="0" placeholder="0">
-        </label>
-
-        <label>
-            Máximo (€)
-            <input type="number" id="preco-max" min="0" placeholder="20">
-        </label>
+        <button>Todos</button>
+        <button>🥗 Vegetariano</button>
+        <button>🌾 Sem glúten</button>
+        <button>🌶️ Picante</button>
+        <button>🍽️ Buffet livre</button>
 
     </div>
-
-    <button class="filter-button">Aplicar filtros</button>
 
 </section>
-
 </main>
 
 </body>
