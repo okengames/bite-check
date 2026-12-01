@@ -82,6 +82,8 @@ h1 span {
     padding: 7px;
     border: 2px solid #333333;
     border-radius: 50px;
+    background: white;
+    overflow: hidden;
 }
 
 .search input {
