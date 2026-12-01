@@ -333,3 +333,157 @@ header {
         flex-direction: column;
     }
 }
+/* NOVO DESIGN DOS FILTROS */
+
+.filters {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 18px;
+}
+
+.filter-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-top h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.filter-top p {
+    color: #888;
+    font-size: 14px;
+}
+
+.filter-menu {
+    position: relative;
+}
+
+.filter-menu summary {
+    list-style: none;
+    cursor: pointer;
+    background: #f63600;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.filter-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.filter-panel {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    z-index: 100;
+    width: 260px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.filter-panel h3 {
+    margin: 10px 0 15px;
+}
+
+.filter-panel label {
+    display: flex;
+    gap: 10px;
+    margin: 14px 0;
+    cursor: pointer;
+}
+
+.filter-panel input[type="checkbox"] {
+    accent-color: #f63600;
+    width: 17px;
+    height: 17px;
+}
+
+.price-inputs {
+    display: flex;
+    gap: 8px;
+}
+
+.price-inputs input {
+    width: 50%;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.quick-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    overflow-x: auto;
+}
+
+.quick-filters span {
+    color: #777;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.quick-filters button {
+    white-space: nowrap;
+    padding: 10px 16px;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    background: #fafafa;
+    cursor: pointer;
+}
+
+.quick-filters button:first-of-type {
+    background: #f63600;
+    color: white;
+    border-color: #f63600;
+}
+
+.quick-filters button:hover {
+    border-color: #f63600;
+}
+
+.filter-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #f63600;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .filters {
+        margin: 30px 12px;
+        padding: 18px;
+    }
+
+    .filter-top h2 {
+        font-size: 21px;
+    }
+
+    .quick-filters {
+        padding-bottom: 8px;
+    }
+
+    .filter-panel {
+        width: 250px;
+        right: 0;
+    }
+}
