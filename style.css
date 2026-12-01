@@ -257,3 +257,9 @@ header {
         border-radius: 0;
     }
 }
+@media (max-width: 600px) {
+    .search {
+        margin-top: 75px;
+        margin-bottom: 40px;
+    }
+}
