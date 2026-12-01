@@ -163,8 +163,13 @@
     <script>
 
 const botao = document.querySelector(".filter-button");
+const limpar = document.getElementById("limpar-filtros");
+const ordenacao = document.getElementById("ordenacao");
+const contador = document.getElementById("contador-resultados");
 
-botao.addEventListener("click", function () {
+const resultados = document.querySelector(".dish-results");
+
+function atualizarPratos() {
 
     const vegetariano = document.getElementById("vegetariano").checked;
     const semGluten = document.getElementById("sem-gluten").checked;
@@ -174,7 +179,9 @@ botao.addEventListener("click", function () {
     const precoMin = document.getElementById("preco-min").value;
     const precoMax = document.getElementById("preco-max").value;
 
-    const pratos = document.querySelectorAll(".dish-card");
+    const pratos = Array.from(document.querySelectorAll(".dish-card"));
+
+    let visiveis = [];
 
     pratos.forEach(prato => {
 
@@ -186,11 +193,62 @@ botao.addEventListener("click", function () {
             (precoMin === "" || Number(prato.dataset.preco) >= Number(precoMin)) &&
             (precoMax === "" || Number(prato.dataset.preco) <= Number(precoMax));
 
-        prato.style.display = corresponde ? "block" : "none";
+        prato.style.display = corresponde ? "" : "none";
+
+        if (corresponde) {
+            visiveis.push(prato);
+        }
 
     });
 
+    const tipoOrdenacao = ordenacao.value;
+
+    if (tipoOrdenacao === "preco-menor") {
+        visiveis.sort((a, b) =>
+            Number(a.dataset.preco) - Number(b.dataset.preco)
+        );
+    }
+
+    if (tipoOrdenacao === "preco-maior") {
+        visiveis.sort((a, b) =>
+            Number(b.dataset.preco) - Number(a.dataset.preco)
+        );
+    }
+
+    if (tipoOrdenacao === "classificacao") {
+        visiveis.sort((a, b) =>
+            Number(b.dataset.rating || 0) - Number(a.dataset.rating || 0)
+        );
+    }
+
+    visiveis.forEach(prato => resultados.appendChild(prato));
+
+    contador.textContent =
+        visiveis.length === 1
+        ? "1 prato encontrado"
+        : visiveis.length + " pratos encontrados";
+
+}
+
+botao.addEventListener("click", atualizarPratos);
+
+ordenacao.addEventListener("change", atualizarPratos);
+
+limpar.addEventListener("click", function() {
+
+    document.querySelectorAll(".filters input[type='checkbox']")
+        .forEach(input => input.checked = false);
+
+    document.getElementById("preco-min").value = "";
+    document.getElementById("preco-max").value = "";
+
+    ordenacao.value = "recentes";
+
+    atualizarPratos();
+
 });
+
+atualizarPratos();
 
 </script>
 </body>
