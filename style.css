@@ -263,3 +263,73 @@ header {
         margin-bottom: 40px;
     }
 }
+/* FILTROS BITE CHECK */
+
+.filters {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #eeeeee;
+    border-radius: 18px;
+    background: white;
+}
+
+.filters h2 {
+    margin-bottom: 20px;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filter-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 14px;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.price-filter {
+    margin-top: 25px;
+}
+
+.price-filter label {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 10px 0 0;
+}
+
+.price-filter input {
+    width: 100px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.filter-button {
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #f63600;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .filters {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+
+    .filter-options {
+        flex-direction: column;
+    }
+}
