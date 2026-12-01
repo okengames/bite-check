@@ -197,3 +197,14 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* BARRA DE NAVEGAÇÃO FIXA */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    border-bottom: 1px solid #eeeeee;
+    width: 100%;
+}
