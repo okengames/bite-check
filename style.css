@@ -553,3 +553,64 @@ header {
         height: 210px;
     }
 }
+/* CONTADOR, LIMPAR E ORDENAÇÃO */
+
+.filter-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filter-actions button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clear-button {
+    background: white;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.clear-button:hover {
+    border-color: #f63600;
+    color: #f63600;
+}
+
+.filter-actions .filter-button {
+    margin-top: 0;
+}
+
+.results-toolbar {
+    max-width: 1000px;
+    margin: 35px auto 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.results-toolbar p {
+    font-weight: bold;
+}
+
+.results-toolbar select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    background: white;
+}
+
+@media (max-width: 750px) {
+    .results-toolbar {
+        margin: 25px 15px 15px;
+        flex-wrap: wrap;
+    }
+
+    .filter-actions {
+        flex-direction: column;
+    }
+}
