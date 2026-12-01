@@ -490,3 +490,16 @@ header {
         right: 0;
     }
 }
+@media (max-width: 600px) {
+    .filter-top {
+        gap: 20px;
+    }
+
+    .filter-top > div {
+        flex: 1;
+    }
+
+    .filter-menu {
+        margin-left: 10px;
+    }
+}
