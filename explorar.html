@@ -141,5 +141,38 @@
 </section>
 </main>
 
+    <script>
+
+const botao = document.querySelector(".filter-button");
+
+botao.addEventListener("click", function () {
+
+    const vegetariano = document.getElementById("vegetariano").checked;
+    const semGluten = document.getElementById("sem-gluten").checked;
+    const picante = document.getElementById("picante").checked;
+    const buffet = document.getElementById("buffet").checked;
+
+    const precoMin = document.getElementById("preco-min").value;
+    const precoMax = document.getElementById("preco-max").value;
+
+    const pratos = document.querySelectorAll(".dish-card");
+
+    pratos.forEach(prato => {
+
+        const corresponde =
+            (!vegetariano || prato.dataset.vegetariano === "sim") &&
+            (!semGluten || prato.dataset.semGluten === "sim") &&
+            (!picante || prato.dataset.picante === "sim") &&
+            (!buffet || prato.dataset.buffet === "sim") &&
+            (precoMin === "" || Number(prato.dataset.preco) >= Number(precoMin)) &&
+            (precoMax === "" || Number(prato.dataset.preco) <= Number(precoMax));
+
+        prato.style.display = corresponde ? "block" : "none";
+
+    });
+
+});
+
+</script>
 </body>
 </html>
