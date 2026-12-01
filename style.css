@@ -436,6 +436,9 @@ header {
     white-space: nowrap;
     font-size: 13px;
 }
+.quick-filters span {
+    display: none;
+}
 
 .quick-filters button {
     white-space: nowrap;
